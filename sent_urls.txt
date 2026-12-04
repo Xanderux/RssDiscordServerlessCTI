@@ -355,3 +355,4 @@ https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/
 https://www.nextron-systems.com/2026/11/25/bringing-nextron-sigma-rules-to-sekoia/
 https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/
 https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/
+https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/
