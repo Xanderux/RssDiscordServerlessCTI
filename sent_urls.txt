@@ -357,3 +357,4 @@ https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/
 https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/
 https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/
 https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/
+https://www.sekoia.com/blog/when-intelligence-becomes-the-threat-cyber-defense-must-evolve
