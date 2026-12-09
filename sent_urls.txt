@@ -359,3 +359,5 @@ https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a
 https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/
 https://www.sekoia.com/blog/when-intelligence-becomes-the-threat-cyber-defense-must-evolve
 https://www.sekoia.com/blog/what-cisos-should-ask-before-handing-work-to-ai-agents
+https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/
+https://www.nextron-systems.com/2026/12/09/nemesiis-cve-2026-142748-yara-rules-for-thor-and-thor-lite/
