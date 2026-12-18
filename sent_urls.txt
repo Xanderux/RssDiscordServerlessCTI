@@ -363,3 +363,5 @@ https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-ac
 https://www.nextron-systems.com/2026/12/09/nemesiis-cve-2026-142748-yara-rules-for-thor-and-thor-lite/
 https://www.sekoia.com/blog/nis2-is-now-law-in-france-the-real-question-is-who-controls-your-security-operations
 https://harfanglab.io/blog/strategy/cyber-ai-2026-in-review-and-2027-predictions/
+https://www.sekoia.com/blog/stop-sending-smes-questionnaires-help-them-defend-themselves
+https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/
