@@ -369,3 +369,4 @@ https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/
 https://www.sekoia.com/blog/humans-in-the-loop-agents-on-the-wire-state-of-ai-in-cyber-operations
 https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/
 https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/
+https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/
